@@ -52,7 +52,7 @@
    <text xml:lang="la">
       <front>
          <div xml:id="starts-on">
-            <pb ed="#F" n="373"/>
+            <pb ed="#F" n="374"/>
          </div>
       </front>
       <body>
@@ -70,7 +70,6 @@
             su<lb ed="#F" n="27" break="no"/>spendere ferrum, melius suspendas; si ad magnetem applices
             <lb ed="#F" n="28"/>
                <!--393.xml-->
-               <pb ed="#F" n="374"/>
                <lb ed="#F" n="29"/>partem ferri Iatiorem, &amp; crassiorem ut in B. quam si applicetur pars gracilis
             <lb ed="#F" n="30"/>&amp; acuta, ut in A. Res per experientiam vera apparebit. Quod .n. ferrum non ita
             <!--393.xml-->
@@ -92,7 +91,7 @@
                </figure>
             </p>
             <p xml:id="p9i7y5-e39934-d1e173">
-               <lb ed="#F" n="4" type="fixed=374"/>Ratio vero nec difficilis, nec obscura est. Cum enim sphaera activitatis ma
+               <lb ed="#F" n="4" type="fixed=375"/>Ratio vero nec difficilis, nec obscura est. Cum enim sphaera activitatis ma
             <lb ed="#F" n="5"/>gnetis procedat uniformiter difformiter recedendo à polis, erit semper 
             in<lb ed="#F" n="6" break="no"/>firmior, quo magis receditur: cum vero ferrum virtutem contrahat à 
             con<lb ed="#F" n="7" break="no"/>tactu magnetis pro ratione qualitatis, quae est in medio; si ferrum ponatur,
